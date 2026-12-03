@@ -1,0 +1,149 @@
+{
+ "task": "tri",
+ "rows": [
+  {
+   "n": 1,
+   "count": 0,
+   "nodes": 0,
+   "jobs": 0,
+   "ms": 0,
+   "cpuMs": 0
+  },
+  {
+   "n": 2,
+   "count": 0,
+   "nodes": 0,
+   "jobs": 0,
+   "ms": 0,
+   "cpuMs": 0
+  },
+  {
+   "n": 3,
+   "count": 0,
+   "nodes": 0,
+   "jobs": 0,
+   "ms": 0,
+   "cpuMs": 0
+  },
+  {
+   "n": 4,
+   "count": 0,
+   "nodes": 0,
+   "jobs": 0,
+   "ms": 0,
+   "cpuMs": 0
+  },
+  {
+   "n": 5,
+   "count": 0,
+   "nodes": 0,
+   "jobs": 0,
+   "ms": 0,
+   "cpuMs": 0
+  },
+  {
+   "n": 6,
+   "count": 0,
+   "nodes": 3,
+   "jobs": 14,
+   "ms": 137,
+   "cpuMs": 2
+  },
+  {
+   "n": 7,
+   "count": 0,
+   "nodes": 53,
+   "jobs": 72,
+   "ms": 104,
+   "cpuMs": 2
+  },
+  {
+   "n": 8,
+   "count": 0,
+   "nodes": 472,
+   "jobs": 217,
+   "ms": 168,
+   "cpuMs": 3
+  },
+  {
+   "n": 9,
+   "count": 3,
+   "nodes": 2351,
+   "jobs": 488,
+   "ms": 202,
+   "cpuMs": 4
+  },
+  {
+   "n": 10,
+   "count": 5,
+   "nodes": 10623,
+   "jobs": 989,
+   "ms": 384,
+   "cpuMs": 17
+  },
+  {
+   "n": 11,
+   "count": 0,
+   "nodes": 52321,
+   "jobs": 1858,
+   "ms": 400,
+   "cpuMs": 38
+  },
+  {
+   "n": 12,
+   "count": 0,
+   "nodes": 241241,
+   "jobs": 3147,
+   "ms": 192,
+   "cpuMs": 62
+  },
+  {
+   "n": 13,
+   "count": 0,
+   "nodes": 1168177,
+   "jobs": 5098,
+   "ms": 754,
+   "cpuMs": 452
+  },
+  {
+   "n": 14,
+   "count": 0,
+   "nodes": 5741652,
+   "jobs": 7787,
+   "ms": 1816,
+   "cpuMs": 1807
+  },
+  {
+   "n": 15,
+   "count": 0,
+   "nodes": 32006241,
+   "jobs": 11642,
+   "ms": 12689,
+   "cpuMs": 12148
+  },
+  {
+   "n": 16,
+   "count": 0,
+   "nodes": 183573242,
+   "jobs": 16527,
+   "ms": 40829,
+   "cpuMs": 87547
+  },
+  {
+   "n": 17,
+   "count": 13440,
+   "nodes": 1133799457,
+   "jobs": 23108,
+   "ms": 569409,
+   "cpuMs": 1453143
+  },
+  {
+   "n": 18,
+   "count": 54947,
+   "nodes": 7234167696,
+   "jobs": 31187,
+   "ms": 3662309,
+   "cpuMs": 7187838
+  }
+ ]
+}

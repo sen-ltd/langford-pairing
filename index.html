@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Langford pairings — a puzzle, a solver, and Godfrey's formula</title>
+    <meta
+      name="description"
+      content="Langford's problem in the browser: arrange 1,1,2,2,…,n,n so that the two k's have k numbers between them. A puzzle with a built-in solver, arc diagrams drawn without crossings, Godfrey's formula, and exhaustive counts that recheck OEIS A014552, A059106, A125762 and A059107."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141518'/%3E%3Cpath d='M6 18 A5 5 0 0 1 16 18' fill='none' stroke='%23d9b45a' stroke-width='2.4'/%3E%3Cpath d='M11 18 A7 7 0 0 0 25 18' fill='none' stroke='%23338ced' stroke-width='2.4'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Langford pairings <span>k numbers between the two k's</span></h1>
+        <p class="sub">
+          In 1958 the Scottish mathematician C. Dudley Langford watched his son stack coloured blocks: the two red ones
+          had one block between them, the two blue ones two, the two yellow ones three. The puzzle: arrange
+          <b>1, 1, 2, 2, …, n, n</b> in a row so that the two k's have exactly <b>k numbers between them</b>.
+          For n = 3 there is one answer, 312132 (and its mirror image 231213). For n = 4 there is one too, 41312432.
+          For n = 5 and 6 there is none, and there never is when n ≡ 1 or 2 (mod 4).
+        </p>
+        <p class="sub">
+          Below you can solve it yourself (the solver counts how many completions your position still has), browse
+          every solution as an <em>arc diagram</em>, and see which ones can be drawn with no two arcs crossing.
+          The counts on the right were computed twice, by exhaustive search and by
+          <b>Godfrey's formula</b>, a sum over 2<sup>2n−1</sup> sign vectors, and rechecked against the OEIS.
+        </p>
+      </header>
+
+      <div id="wrap">
+        <div class="stage">
+          <h3>play <span class="dim">— pick a number, then the slot for its first copy</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">puzzle <select id="selPlay"></select></label>
+              <button id="btnHint">Hint</button>
+              <button id="btnSolve">Solve</button>
+              <button id="btnUndo">Undo</button>
+              <button id="btnClear">Clear</button>
+              <button id="btnRandom">Random solution</button>
+            </div>
+            <div id="palette"></div>
+            <div id="board"></div>
+            <svg id="arcs" class="arcs"></svg>
+            <div id="playStatus" class="small"></div>
+          </div>
+
+          <h3>every solution <span class="dim">— one per mirror pair, arcs drawn without crossings when possible</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">order <select id="selList"></select></label>
+              <label class="sel chk"><input type="checkbox" id="chkPlanar" /> planar only</label>
+              <span id="listInfo" class="small dim"></span>
+            </div>
+            <div id="gallery"></div>
+          </div>
+
+          <h3>Godfrey's formula <span class="dim">— count without searching</span></h3>
+          <div class="panel">
+            <p class="small formula">
+              2<sup>2n</sup> · (ordered solutions) = Σ<sub>x ∈ {−1,1}<sup>2n</sup></sub> (Π<sub>i</sub> x<sub>i</sub>) ·
+              Π<sub>k=1..n</sub> Σ<sub>i</sub> x<sub>i</sub> x<sub>i+k+1</sub>
+            </p>
+            <p class="small dim">
+              Expanding the product picks one arc (i, i + k + 1) for every k; summing over all sign vectors x cancels
+              every term in which some position is used twice or not at all. A Gray code flips one x<sub>i</sub> per
+              step, so each of the 2<sup>2n−1</sup> terms costs O(n). The worker sums them modulo two primes and
+              recovers the count by the Chinese remainder theorem.
+            </p>
+            <div class="controls">
+              <label class="sel">count <select id="selGod"></select></label>
+              <button id="btnGod" class="primary">Run</button>
+              <span id="godInfo" class="small dim"></span>
+            </div>
+            <div class="bar"><i id="godBar"></i></div>
+            <div id="godOut" class="small"></div>
+          </div>
+        </div>
+
+        <div class="side">
+          <h3>counts <span class="dim">— search and formula vs OEIS</span></h3>
+          <div class="panel" id="census"></div>
+          <h3>checks</h3>
+          <div class="panel" id="checks"></div>
+        </div>
+      </div>
+
+      <footer>
+        <a href="https://github.com/sen-ltd/langford-pairing">source</a> · MIT · <a href="https://sen.ltd/">SEN LLC</a> ·
+        OEIS data (A014552, A059106, A125762, A059107, A050998) under CC BY-SA 4.0
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

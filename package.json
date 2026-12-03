@@ -1,0 +1,23 @@
+{
+  "name": "langford-pairing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Langford pairings in the browser: a puzzle with a built-in solver, arc diagrams with planar two-sided drawings, Godfrey's formula on worker threads up to n = 20, and exhaustive searches that recheck OEIS A014552, A059106, A125762 and A059107. TypeScript, no runtime deps.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "godfrey": "node tools/godfrey.mts",
+    "search": "node tools/search.mts",
+    "verify": "node tools/verify.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,311 @@
+{
+ "threads": 9,
+ "rows": [
+  {
+   "kind": "langford",
+   "n": 1,
+   "terms": 2,
+   "jobs": 1,
+   "ms": 81,
+   "cpuMs": 0,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 2,
+   "terms": 8,
+   "jobs": 1,
+   "ms": 55,
+   "cpuMs": 0,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 3,
+   "terms": 32,
+   "jobs": 1,
+   "ms": 41,
+   "cpuMs": 1,
+   "count": "1"
+  },
+  {
+   "kind": "langford",
+   "n": 4,
+   "terms": 128,
+   "jobs": 1,
+   "ms": 76,
+   "cpuMs": 1,
+   "count": "1"
+  },
+  {
+   "kind": "langford",
+   "n": 5,
+   "terms": 512,
+   "jobs": 1,
+   "ms": 76,
+   "cpuMs": 1,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 6,
+   "terms": 2048,
+   "jobs": 1,
+   "ms": 66,
+   "cpuMs": 1,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 7,
+   "terms": 8192,
+   "jobs": 1,
+   "ms": 64,
+   "cpuMs": 5,
+   "count": "26"
+  },
+  {
+   "kind": "langford",
+   "n": 8,
+   "terms": 32768,
+   "jobs": 1,
+   "ms": 48,
+   "cpuMs": 9,
+   "count": "150"
+  },
+  {
+   "kind": "langford",
+   "n": 9,
+   "terms": 131072,
+   "jobs": 1,
+   "ms": 89,
+   "cpuMs": 29,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 10,
+   "terms": 524288,
+   "jobs": 1,
+   "ms": 137,
+   "cpuMs": 67,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 11,
+   "terms": 2097152,
+   "jobs": 1,
+   "ms": 385,
+   "cpuMs": 339,
+   "count": "17792"
+  },
+  {
+   "kind": "langford",
+   "n": 12,
+   "terms": 8388608,
+   "jobs": 1,
+   "ms": 1223,
+   "cpuMs": 1152,
+   "count": "108144"
+  },
+  {
+   "kind": "langford",
+   "n": 13,
+   "terms": 33554432,
+   "jobs": 2,
+   "ms": 2028,
+   "cpuMs": 3933,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 14,
+   "terms": 134217728,
+   "jobs": 8,
+   "ms": 4513,
+   "cpuMs": 34229,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 15,
+   "terms": 536870912,
+   "jobs": 32,
+   "ms": 17996,
+   "cpuMs": 150100,
+   "count": "39809640"
+  },
+  {
+   "kind": "langford",
+   "n": 16,
+   "terms": 2147483648,
+   "jobs": 128,
+   "ms": 119393,
+   "cpuMs": 1032715,
+   "count": "326721800"
+  },
+  {
+   "kind": "skolem",
+   "n": 2,
+   "terms": 8,
+   "jobs": 1,
+   "ms": 80,
+   "cpuMs": 0,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 3,
+   "terms": 32,
+   "jobs": 1,
+   "ms": 375,
+   "cpuMs": 0,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 4,
+   "terms": 128,
+   "jobs": 1,
+   "ms": 50,
+   "cpuMs": 0,
+   "count": "3"
+  },
+  {
+   "kind": "skolem",
+   "n": 5,
+   "terms": 512,
+   "jobs": 1,
+   "ms": 44,
+   "cpuMs": 1,
+   "count": "5"
+  },
+  {
+   "kind": "skolem",
+   "n": 6,
+   "terms": 2048,
+   "jobs": 1,
+   "ms": 119,
+   "cpuMs": 6,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 7,
+   "terms": 8192,
+   "jobs": 1,
+   "ms": 46,
+   "cpuMs": 2,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 8,
+   "terms": 32768,
+   "jobs": 1,
+   "ms": 34,
+   "cpuMs": 4,
+   "count": "252"
+  },
+  {
+   "kind": "skolem",
+   "n": 9,
+   "terms": 131072,
+   "jobs": 1,
+   "ms": 205,
+   "cpuMs": 132,
+   "count": "1328"
+  },
+  {
+   "kind": "skolem",
+   "n": 10,
+   "terms": 524288,
+   "jobs": 1,
+   "ms": 174,
+   "cpuMs": 83,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 11,
+   "terms": 2097152,
+   "jobs": 1,
+   "ms": 772,
+   "cpuMs": 654,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 12,
+   "terms": 8388608,
+   "jobs": 1,
+   "ms": 3220,
+   "cpuMs": 2945,
+   "count": "227968"
+  },
+  {
+   "kind": "skolem",
+   "n": 13,
+   "terms": 33554432,
+   "jobs": 2,
+   "ms": 8572,
+   "cpuMs": 16608,
+   "count": "1520280"
+  },
+  {
+   "kind": "skolem",
+   "n": 14,
+   "terms": 134217728,
+   "jobs": 8,
+   "ms": 11193,
+   "cpuMs": 84637,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 15,
+   "terms": 536870912,
+   "jobs": 32,
+   "ms": 19520,
+   "cpuMs": 162340,
+   "count": "0"
+  },
+  {
+   "kind": "skolem",
+   "n": 16,
+   "terms": 2147483648,
+   "jobs": 128,
+   "ms": 66502,
+   "cpuMs": 588448,
+   "count": "700078384"
+  },
+  {
+   "kind": "skolem",
+   "n": 17,
+   "terms": 8589934592,
+   "jobs": 512,
+   "ms": 232979,
+   "cpuMs": 2083095,
+   "count": "6124491248"
+  },
+  {
+   "kind": "langford",
+   "n": 17,
+   "terms": 8589934592,
+   "jobs": 512,
+   "ms": 343859,
+   "cpuMs": 3071897,
+   "count": "0"
+  },
+  {
+   "kind": "langford",
+   "n": 19,
+   "terms": 137438953472,
+   "jobs": 2048,
+   "ms": 7119680,
+   "cpuMs": 64033753,
+   "count": "256814891280"
+  }
+ ]
+}
