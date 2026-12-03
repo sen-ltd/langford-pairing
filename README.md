@@ -153,3 +153,10 @@ ref/                  OEIS b-files
 ## License
 
 MIT. OEIS b-files in `ref/` are from the OEIS (CC BY-SA 4.0).
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/langford-pairing/
+- 📝 記事: https://qiita.com/sen-ltd/items/38141f28267db30102cc
+<!-- /sen-publish:links -->
